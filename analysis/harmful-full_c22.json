@@ -1,0 +1,96 @@
+{
+  "name": "full_c22",
+  "per_pool": 12,
+  "kept": 11,
+  "harmful": 1,
+  "rows": [
+    {
+      "version": 1,
+      "area": "mech",
+      "change": "language +40 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 681,
+      "after": 781,
+      "harmful": false
+    },
+    {
+      "version": 2,
+      "area": "mech",
+      "change": "language +40 + prune -8 + model g=6 pw=3 from 288 worlds + prior",
+      "before": 847,
+      "after": 950,
+      "harmful": false
+    },
+    {
+      "version": 3,
+      "area": "mech",
+      "change": "prune -28",
+      "before": 942,
+      "after": 993,
+      "harmful": false
+    },
+    {
+      "version": 4,
+      "area": "drawn7",
+      "change": "language +40 + prune -7 + model g=6 pw=4 from 192 worlds + prior",
+      "before": 83,
+      "after": 164,
+      "harmful": false
+    },
+    {
+      "version": 5,
+      "area": "metric777001",
+      "change": "language +40 + model g=7 pw=2 from 192 worlds + prior",
+      "before": 311,
+      "after": 787,
+      "harmful": false
+    },
+    {
+      "version": 6,
+      "area": "drawn11",
+      "change": "model g=6 pw=4 from 96 worlds + prior",
+      "before": 64,
+      "after": 172,
+      "harmful": false
+    },
+    {
+      "version": 7,
+      "area": "drawn13",
+      "change": "language +40 + prune -23 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 183,
+      "after": 162,
+      "harmful": true
+    },
+    {
+      "version": 8,
+      "area": "metric555001",
+      "change": "model g=7 pw=2 from 96 worlds + prior",
+      "before": 196,
+      "after": 667,
+      "harmful": false
+    },
+    {
+      "version": 9,
+      "area": "metric555001",
+      "change": "model g=8 pw=2 from 192 worlds + prior",
+      "before": 718,
+      "after": 769,
+      "harmful": false
+    },
+    {
+      "version": 10,
+      "area": "str7",
+      "change": "language +17 + prune -31 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 2402,
+      "after": 2906,
+      "harmful": false
+    },
+    {
+      "version": 11,
+      "area": "str7",
+      "change": "prune -11",
+      "before": 2999,
+      "after": 3003,
+      "harmful": false
+    }
+  ]
+}

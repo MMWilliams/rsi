@@ -1,0 +1,96 @@
+{
+  "name": "full_c30",
+  "per_pool": 12,
+  "kept": 11,
+  "harmful": 2,
+  "rows": [
+    {
+      "version": 1,
+      "area": "mech",
+      "change": "language +40 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 678,
+      "after": 876,
+      "harmful": false
+    },
+    {
+      "version": 2,
+      "area": "mech",
+      "change": "language +40 + prune -10 + model g=6 pw=2 from 288 worlds + prior",
+      "before": 951,
+      "after": 1082,
+      "harmful": false
+    },
+    {
+      "version": 3,
+      "area": "drawn7",
+      "change": "language +40 + prune -41 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 99,
+      "after": 245,
+      "harmful": false
+    },
+    {
+      "version": 4,
+      "area": "drawn7",
+      "change": "prune -19",
+      "before": 221,
+      "after": 225,
+      "harmful": false
+    },
+    {
+      "version": 5,
+      "area": "drawn11",
+      "change": "model g=7 pw=4 from 96 worlds + prior",
+      "before": 201,
+      "after": 224,
+      "harmful": false
+    },
+    {
+      "version": 6,
+      "area": "drawn13",
+      "change": "model g=8 pw=4 from 96 worlds + prior",
+      "before": 142,
+      "after": 180,
+      "harmful": false
+    },
+    {
+      "version": 7,
+      "area": "drawn13",
+      "change": "model g=8 pw=4 from 192 worlds + prior",
+      "before": 213,
+      "after": 200,
+      "harmful": true
+    },
+    {
+      "version": 8,
+      "area": "metric555001",
+      "change": "model g=8 pw=3 from 96 worlds + prior",
+      "before": 221,
+      "after": 622,
+      "harmful": false
+    },
+    {
+      "version": 9,
+      "area": "str7",
+      "change": "language +18 + prune -8 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 2322,
+      "after": 3020,
+      "harmful": false
+    },
+    {
+      "version": 10,
+      "area": "str7",
+      "change": "prune -12",
+      "before": 3076,
+      "after": 3059,
+      "harmful": true
+    },
+    {
+      "version": 11,
+      "area": "mech",
+      "change": "model g=6 pw=2 from 480 worlds + prior",
+      "before": 1081,
+      "after": 1152,
+      "harmful": false
+    }
+  ]
+}

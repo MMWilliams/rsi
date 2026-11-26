@@ -1,0 +1,300 @@
+mech life 0: solved 2087
+  together: held-out 821 -> 1324 [+6.6, +14.2] per world KEPT; {"trained": 33.6, "unfamiliar": 12.7, "untrained": 36.5}
+  version 1, language 346, live 9.8M proof 9.8M; 43 s
+mech life 1: solved 2460
+  together: held-out 1287 -> 1296 [-3.9, +1.6] per world dropped; {"trained": 35.6, "unfamiliar": 17.4, "untrained": 28.0}
+  model: held-out 1287 -> 1271 [-2.6, +1.8] per world dropped; {"trained": 33.9, "unfamiliar": 12.6, "untrained": 32.9}
+  extend: held-out 1287 -> 1312 [-0.5, +1.7] per world dropped; {"trained": 33.0, "unfamiliar": 14.4, "untrained": 34.6}
+  version 1, language 346, live 19.7M proof 27.0M; 81 s
+mech life 2: solved 2717
+  together: held-out 1299 -> 1478 [+0.9, +6.6] per world KEPT; {"trained": 38.4, "unfamiliar": 16.1, "untrained": 37.8}
+  version 2, language 376, live 29.5M proof 36.9M; 63 s
+mech life 3: solved 3054
+  together: held-out 1364 -> 1434 [-1.0, +4.1] per world dropped; {"trained": 40.1, "unfamiliar": 11.9, "untrained": 37.7}
+  model: held-out 1364 -> 1292 [-2.3, +1.4] per world dropped; {"trained": 42.8, "unfamiliar": 9.0, "untrained": 29.0}
+  prune: held-out 1364 -> 1449 [-0.0, +3.8] per world dropped; {"trained": 41.5, "unfamiliar": 11.5, "untrained": 37.6}
+  extend: held-out 1364 -> 1357 [-1.5, +1.1] per world dropped; {"trained": 40.6, "unfamiliar": 13.2, "untrained": 31.1}
+  version 2, language 376, live 39.3M proof 68.8M; 138 s
+drawn7 life 0: solved 935
+  together: held-out 474 -> 653 [+0.8, +6.7] per world KEPT; {"env": 13.6} elsewhere {"mech": "1120->1118"}
+  version 3, language 375, live 49.2M proof 86.0M; 83 s
+drawn7 life 1: solved 1476
+  together: held-out 683 -> 706 [-1.1, +2.2] per world dropped; {"env": 14.7}
+  model: held-out 683 -> 699 [-1.1, +1.8] per world dropped; {"env": 14.6}
+  prune: held-out 683 -> 694 [-0.2, +0.7] per world dropped; {"env": 14.5}
+  extend: held-out 683 -> 612 [-1.3, +1.0] per world dropped; {"env": 12.8}
+  version 3, language 375, live 59.0M proof 108.1M; 107 s
+drawn7 life 2: solved 1389
+  together: held-out 703 -> 759 [-0.1, +2.5] per world dropped; {"env": 15.8}
+  model: held-out 703 -> 730 [-0.5, +1.6] per world dropped; {"env": 15.2}
+  prune: held-out 703 -> 761 [+0.6, +1.9] per world KEPT; {"env": 15.9} elsewhere {"mech": "1208->1231"}
+  extend: held-out 762 -> 775 [-0.6, +1.3] per world dropped; {"env": 16.1}
+  version 4, language 356, live 68.8M proof 154.8M; 172 s
+metric777001 life 0: solved 921
+  together: held-out 501 -> 1375 [+13.7, +22.8] per world dropped; {"seen_centre": 33.2, "unfamiliar_centre": 24.0} elsewhere {"mech": "924->900", "drawn7": "424->386"}
+  policy: fallbacks ['prune', 'extend+model'], retired {"model": {"rejections": 4, "since": 7}, "extend": {"rejections": 4, "since": 7}}
+  extend+model: held-out 501 -> 1375 [+13.7, +22.8] per world dropped; {"seen_centre": 33.2, "unfamiliar_centre": 24.0} elsewhere {"mech": "924->900", "drawn7": "424->386"}
+  version 4, language 356, live 78.6M proof 188.0M; 135 s
+metric777001 life 1: solved 815
+  together: held-out 501 -> 1517 [+16.4, +25.8] per world dropped; {"seen_centre": 39.1, "unfamiliar_centre": 24.1} elsewhere {"mech": "924->915", "drawn7": "424->408"}
+  policy: fallbacks ['prune', 'extend+model'], retired {"model": {"rejections": 4, "since": 7}, "extend": {"rejections": 4, "since": 7}}
+  extend+model: held-out 501 -> 1517 [+16.4, +25.8] per world dropped; {"seen_centre": 39.1, "unfamiliar_centre": 24.1} elsewhere {"mech": "924->915", "drawn7": "424->408"}
+  version 4, language 356, live 88.5M proof 215.0M; 120 s
+metric777001 life 2: solved 1005
+  together: held-out 501 -> 1579 [+17.5, +27.5] per world dropped; {"seen_centre": 41.2, "unfamiliar_centre": 24.5} elsewhere {"mech": "924->908", "drawn7": "424->404"}
+  policy: fallbacks ['prune', 'extend+model'], retired {"model": {"rejections": 4, "since": 7}, "extend": {"rejections": 4, "since": 7}}
+  extend+model: held-out 501 -> 1579 [+17.5, +27.5] per world dropped; {"seen_centre": 41.2, "unfamiliar_centre": 24.5} elsewhere {"mech": "924->908", "drawn7": "424->404"}
+  version 4, language 356, live 98.3M proof 242.1M; 124 s
+drawn11 life 0: solved 987
+  together: held-out 447 -> 559 [-0.3, +4.8] per world dropped; {"env": 11.6} elsewhere {"mech": "1125->1104", "drawn7": "399->376", "metric777001": "232->190"}
+  policy: fallbacks ['model', 'prune', 'extend'], retired {"model": {"rejections": 4, "since": 7}, "extend": {"rejections": 4, "since": 7}}
+  model: held-out 447 -> 618 [+1.2, +6.1] per world KEPT; {"env": 12.9}
+  extend: held-out 673 -> 582 [-1.7, +0.6] per world dropped; {"env": 12.1}
+  version 5, language 356, live 108.1M proof 291.2M; 169 s
+drawn11 life 1: solved 1463
+  together: held-out 709 -> 719 [-1.4, +1.8] per world dropped; {"env": 15.0}
+  policy: fallbacks ['model', 'prune', 'extend+model'], retired {"extend": {"rejections": 5, "since": 7}}
+  model: held-out 709 -> 706 [-1.4, +1.2] per world dropped; {"env": 14.7}
+  prune: held-out 709 -> 719 [-0.1, +0.5] per world dropped; {"env": 15.0}
+  extend+model: held-out 709 -> 688 [-2.0, +1.2] per world dropped; {"env": 14.3}
+  version 5, language 356, live 118.0M proof 325.6M; 125 s
+drawn13 life 0: solved 952
+  together: held-out 417 -> 704 [+3.3, +8.7] per world dropped; {"env": 14.7} elsewhere {"mech": "1123->971", "drawn7": "342->340", "metric777001": "243->231", "drawn11": "338->341"}
+  policy: fallbacks ['model', 'prune'], retired {"extend": {"rejections": 5, "since": 7}, "extend+model": {"rejections": 4, "since": 12}}
+  model: held-out 417 -> 719 [+3.5, +9.1] per world KEPT; {"env": 15.0}
+  prune: held-out 760 -> 780 [-0.2, +1.2] per world dropped; {"env": 16.2}
+  version 6, language 356, live 127.8M proof 372.3M; 162 s
+drawn13 life 1: solved 1505
+  together: held-out 778 -> 836 [-0.5, +3.0] per world dropped; {"env": 17.4}
+  policy: fallbacks ['model', 'prune'], retired {"extend": {"rejections": 5, "since": 7}, "extend+model": {"rejections": 4, "since": 12}}
+  model: held-out 778 -> 842 [+0.1, +2.7] per world KEPT; {"env": 17.5}
+  prune: held-out 804 -> 810 [-0.3, +0.5] per world dropped; {"env": 16.9}
+  version 7, language 356, live 137.6M proof 406.7M; 124 s
+metric555001 life 0: solved 993
+  together: held-out 443 -> 1344 [+14.4, +23.5] per world dropped; {"seen_centre": 37.1, "unfamiliar_centre": 18.9} elsewhere {"mech": "1232->1244", "drawn7": "448->411", "metric777001": "218->266", "drawn11": "462->519", "drawn13": "387->394"}
+  policy: fallbacks ['model', 'prune', 'extend'], retired {"extend": {"rejections": 5, "since": 7}, "extend+model": {"rejections": 4, "since": 12}}
+  model: held-out 443 -> 1231 [+12.2, +21.0] per world KEPT; {"seen_centre": 33.7, "unfamiliar_centre": 17.6}
+  prune: held-out 1285 -> 1309 [-0.2, +1.5] per world dropped; {"seen_centre": 36.7, "unfamiliar_centre": 17.9}
+  extend: held-out 1285 -> 1325 [-1.0, +2.8] per world dropped; {"seen_centre": 36.2, "unfamiliar_centre": 19.0}
+  version 8, language 356, live 147.5M proof 463.3M; 200 s
+metric555001 life 1: solved 3161
+  together: held-out 1318 -> 1387 [-1.6, +4.2] per world dropped; {"seen_centre": 37.7, "unfamiliar_centre": 20.1}
+  policy: fallbacks ['model', 'extend+model'], retired {"extend": {"rejections": 6, "since": 7}, "extend+model": {"rejections": 4, "since": 12}, "prune": {"rejections": 4, "since": 15}}
+  model: held-out 1318 -> 1346 [-1.5, +2.6] per world dropped; {"seen_centre": 36.5, "unfamiliar_centre": 19.5}
+  extend+model: held-out 1318 -> 1388 [-1.6, +4.2] per world dropped; {"seen_centre": 37.8, "unfamiliar_centre": 20.0}
+  version 8, language 356, live 157.3M proof 482.9M; 107 s
+str7 life 0: solved 6462
+  together: held-out 2782 -> 3645 [+13.0, +23.4] per world KEPT; {"trained": 81.4, "unfamiliar": 64.4, "untrained": 82.0}
+  version 9, language 366, live 167.1M proof 492.7M; 29 s
+str7 life 1: solved 8054
+  together: held-out 4121 -> 4006 [-6.8, +0.3] per world dropped; {"trained": 83.2, "unfamiliar": 85.0, "untrained": 82.1}
+  model: held-out 4121 -> 4006 [-6.8, +0.3] per world dropped; {"trained": 83.2, "unfamiliar": 85.0, "untrained": 82.1}
+  extend: held-out 4121 -> 4124 [+0.0, +0.0] per world dropped; {"trained": 83.5, "unfamiliar": 92.4, "untrained": 81.9}
+  version 9, language 366, live 176.9M proof 505.0M; 30 s
+str7 life 2: solved 8147
+  together: held-out 4135 -> 4072 [-2.2, +1.0] per world dropped; {"trained": 83.2, "unfamiliar": 90.0, "untrained": 81.2}
+  model: held-out 4135 -> 4072 [-2.2, +1.0] per world dropped; {"trained": 83.2, "unfamiliar": 90.0, "untrained": 81.2}
+  prune: held-out 4135 -> 4169 [+0.2, +1.3] per world KEPT; {"trained": 87.2, "unfamiliar": 91.9, "untrained": 81.5}
+  extend: held-out 4016 -> 3984 [+0.0, +0.0] per world dropped; {"trained": 87.1, "unfamiliar": 80.5, "untrained": 81.4}
+  version 10, language 354, live 186.8M proof 527.2M; 38 s
+mech life 4: solved 3167
+  together: held-out 1403 -> 1266 [-3.6, +3.7] per world dropped; {"trained": 21.1, "unfamiliar": 15.6, "untrained": 42.4}
+  policy: fallbacks ['model'], retired {"extend": {"rejections": 6, "since": 7}, "extend+model": {"rejections": 5, "since": 12}, "prune": {"rejections": 4, "since": 15}}
+  model: held-out 1403 -> 1480 [-0.4, +3.7] per world KEPT; {"trained": 39.6, "unfamiliar": 12.9, "untrained": 40.1}
+  version 11, language 354, live 196.6M proof 549.3M; 113 s
+mech life 5: solved 3282
+  together: held-out 1580 -> 1625 [-1.2, +3.0] per world dropped; {"trained": 38.7, "unfamiliar": 17.5, "untrained": 45.4}
+  policy: fallbacks ['model'], retired {"extend": {"rejections": 6, "since": 7}, "extend+model": {"rejections": 5, "since": 12}, "prune": {"rejections": 4, "since": 15}}
+  model: held-out 1580 -> 1637 [-0.7, +3.1] per world dropped; {"trained": 38.9, "unfamiliar": 15.2, "untrained": 48.1}
+  version 11, language 354, live 206.4M proof 564.0M; 94 s
+mech fresh held-out 1283 -> 2169
+drawn7 fresh held-out 276 -> 394
+metric777001 fresh held-out 590 -> 659
+drawn11 fresh held-out 364 -> 450
+drawn13 fresh held-out 258 -> 354
+metric555001 fresh held-out 520 -> 1427
+str7 fresh held-out 4640 -> 6089
+{
+ "name": "full_c30",
+ "version": 11,
+ "budget": 1024,
+ "areas": {
+  "mech": {
+   "start": {
+    "budget": 1024,
+    "total": 1283,
+    "by_pool": {
+     "trained": 22.5,
+     "unfamiliar": 5.291666666666667,
+     "untrained": 25.666666666666668
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 2169,
+    "by_pool": {
+     "trained": 32.375,
+     "unfamiliar": 13.166666666666666,
+     "untrained": 44.833333333333336
+    }
+   },
+   "gain": 886
+  },
+  "drawn7": {
+   "start": {
+    "budget": 1024,
+    "total": 276,
+    "by_pool": {
+     "env": 11.5
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 394,
+    "by_pool": {
+     "env": 16.416666666666668
+    }
+   },
+   "gain": 118
+  },
+  "metric777001": {
+   "start": {
+    "budget": 1024,
+    "total": 590,
+    "by_pool": {
+     "seen_centre": 18.125,
+     "unfamiliar_centre": 6.458333333333333
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 659,
+    "by_pool": {
+     "seen_centre": 15.791666666666666,
+     "unfamiliar_centre": 11.666666666666666
+    }
+   },
+   "gain": 69
+  },
+  "drawn11": {
+   "start": {
+    "budget": 1024,
+    "total": 364,
+    "by_pool": {
+     "env": 15.166666666666666
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 450,
+    "by_pool": {
+     "env": 18.75
+    }
+   },
+   "gain": 86
+  },
+  "drawn13": {
+   "start": {
+    "budget": 1024,
+    "total": 258,
+    "by_pool": {
+     "env": 10.75
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 354,
+    "by_pool": {
+     "env": 14.75
+    }
+   },
+   "gain": 96
+  },
+  "metric555001": {
+   "start": {
+    "budget": 1024,
+    "total": 520,
+    "by_pool": {
+     "seen_centre": 19.166666666666668,
+     "unfamiliar_centre": 2.5
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 1427,
+    "by_pool": {
+     "seen_centre": 39.583333333333336,
+     "unfamiliar_centre": 19.875
+    }
+   },
+   "gain": 907
+  },
+  "str7": {
+   "start": {
+    "budget": 1024,
+    "total": 4640,
+    "by_pool": {
+     "trained": 73.125,
+     "unfamiliar": 53.583333333333336,
+     "untrained": 66.625
+    }
+   },
+   "carried": {
+    "budget": 1024,
+    "total": 6089,
+    "by_pool": {
+     "trained": 86.25,
+     "unfamiliar": 85.25,
+     "untrained": 82.20833333333333
+    }
+   },
+   "gain": 1449
+  }
+ },
+ "lives": {
+  "mech": 6,
+  "drawn7": 3,
+  "metric777001": 3,
+  "drawn11": 2,
+  "drawn13": 2,
+  "metric555001": 2,
+  "str7": 3
+ },
+ "resource": {
+  "live_scans": 206438400,
+  "proof_scans": 564019200,
+  "invention_tests": 1730966
+ },
+ "invented": {
+  "kept": 48,
+  "by_true_family": {
+   "popcount": 12,
+   "xormod": 16,
+   "novel": 14,
+   "str:generator": 6
+  }
+ }
+}
+1 language +40 + model g=6 pw=4 from 96 worlds + prior ok
+2 language +40 + prune -10 + model g=6 pw=2 from 288 worlds + prior ok
+3 language +40 + prune -41 + model g=6 pw=4 from 96 worlds + prior ok
+4 prune -19 ok
+5 model g=7 pw=4 from 96 worlds + prior ok
+6 model g=8 pw=4 from 96 worlds + prior ok
+7 model g=8 pw=4 from 192 worlds + prior ok
+8 model g=8 pw=3 from 96 worlds + prior ok
+9 language +18 + prune -8 + model g=6 pw=4 from 96 worlds + prior ok
+10 prune -12 ok
+11 model g=6 pw=2 from 480 worlds + prior ok
+{"name": "full_c30", "passed": true, "policy_ok": true, "meta_ok": true, "meta": []}
+harm {'version': 1, 'area': 'mech', 'change': 'language +40 + model g=6 pw=4 from 96 worlds + prior', 'before': 678, 'after': 876, 'harmful': False}
+harm {'version': 2, 'area': 'mech', 'change': 'language +40 + prune -10 + model g=6 pw=2 from 288 worlds + prior', 'before': 951, 'after': 1082, 'harmful': False}
+harm {'version': 3, 'area': 'drawn7', 'change': 'language +40 + prune -41 + model g=6 pw=4 from 96 worlds + prior', 'before': 99, 'after': 245, 'harmful': False}
+harm {'version': 4, 'area': 'drawn7', 'change': 'prune -19', 'before': 221, 'after': 225, 'harmful': False}
+harm {'version': 5, 'area': 'drawn11', 'change': 'model g=7 pw=4 from 96 worlds + prior', 'before': 201, 'after': 224, 'harmful': False}
+harm {'version': 6, 'area': 'drawn13', 'change': 'model g=8 pw=4 from 96 worlds + prior', 'before': 142, 'after': 180, 'harmful': False}
+harm {'version': 7, 'area': 'drawn13', 'change': 'model g=8 pw=4 from 192 worlds + prior', 'before': 213, 'after': 200, 'harmful': True}
+harm {'version': 8, 'area': 'metric555001', 'change': 'model g=8 pw=3 from 96 worlds + prior', 'before': 221, 'after': 622, 'harmful': False}
+harm {'version': 9, 'area': 'str7', 'change': 'language +18 + prune -8 + model g=6 pw=4 from 96 worlds + prior', 'before': 2322, 'after': 3020, 'harmful': False}
+harm {'version': 10, 'area': 'str7', 'change': 'prune -12', 'before': 3076, 'after': 3059, 'harmful': True}
+harm {'version': 11, 'area': 'mech', 'change': 'model g=6 pw=2 from 480 worlds + prior', 'before': 1081, 'after': 1152, 'harmful': False}

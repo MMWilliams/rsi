@@ -1,0 +1,80 @@
+{
+  "name": "full_c29",
+  "per_pool": 12,
+  "kept": 9,
+  "harmful": 1,
+  "rows": [
+    {
+      "version": 1,
+      "area": "mech",
+      "change": "language +40 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 678,
+      "after": 969,
+      "harmful": false
+    },
+    {
+      "version": 2,
+      "area": "mech",
+      "change": "language +40 + prune -8 + model g=6 pw=3 from 288 worlds + prior",
+      "before": 971,
+      "after": 1077,
+      "harmful": false
+    },
+    {
+      "version": 3,
+      "area": "drawn7",
+      "change": "language +40 + prune -35 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 144,
+      "after": 208,
+      "harmful": false
+    },
+    {
+      "version": 4,
+      "area": "metric777001",
+      "change": "language +40 + prune -23 + model g=8 pw=4 from 96 worlds + prior",
+      "before": 215,
+      "after": 470,
+      "harmful": false
+    },
+    {
+      "version": 5,
+      "area": "drawn11",
+      "change": "language +40 + prune -23 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 84,
+      "after": 199,
+      "harmful": false
+    },
+    {
+      "version": 6,
+      "area": "metric555001",
+      "change": "model g=7 pw=3 from 96 worlds + prior",
+      "before": 147,
+      "after": 601,
+      "harmful": false
+    },
+    {
+      "version": 7,
+      "area": "metric555001",
+      "change": "model g=8 pw=2 from 192 worlds + prior",
+      "before": 628,
+      "after": 583,
+      "harmful": true
+    },
+    {
+      "version": 8,
+      "area": "str7",
+      "change": "language +15 + prune -17 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 2283,
+      "after": 2937,
+      "harmful": false
+    },
+    {
+      "version": 9,
+      "area": "mech",
+      "change": "model g=7 pw=4 from 480 worlds + prior",
+      "before": 1010,
+      "after": 1073,
+      "harmful": false
+    }
+  ]
+}

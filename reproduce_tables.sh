@@ -6,7 +6,7 @@
 set -e
 py=${PYTHON:-python}
 sha256sum -c --quiet v11.1.sha256 arms.sha256 arms2.sha256
-for script in summarize_v11_replication rejudge_proofs summarize_arms summarize_limits second_draw truth_labels paper_tables; do
+for script in summarize_v11_replication rejudge_proofs summarize_arms summarize_limits second_draw truth_labels summarize_arms10 paper_tables; do
   "$py" "$script.py" > /dev/null
 done
 git diff --exit-code --stat -- analysis paper

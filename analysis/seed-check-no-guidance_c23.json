@@ -1,0 +1,169 @@
+{
+  "name": "no-guidance_c23",
+  "version": 1,
+  "budget": 1024,
+  "areas": {
+    "mech": {
+      "start": {
+        "budget": 1024,
+        "total": 1166,
+        "by_pool": {
+          "trained": 23.416666666666668,
+          "unfamiliar": 4.541666666666667,
+          "untrained": 20.625
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 904,
+        "by_pool": {
+          "trained": 15.125,
+          "unfamiliar": 9.375,
+          "untrained": 13.166666666666666
+        }
+      },
+      "gain": -262
+    },
+    "drawn7": {
+      "start": {
+        "budget": 1024,
+        "total": 260,
+        "by_pool": {
+          "env": 10.833333333333334
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 302,
+        "by_pool": {
+          "env": 12.583333333333334
+        }
+      },
+      "gain": 42
+    },
+    "metric777001": {
+      "start": {
+        "budget": 1024,
+        "total": 305,
+        "by_pool": {
+          "seen_centre": 8.041666666666666,
+          "unfamiliar_centre": 4.666666666666667
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 385,
+        "by_pool": {
+          "seen_centre": 8.125,
+          "unfamiliar_centre": 7.916666666666667
+        }
+      },
+      "gain": 80
+    },
+    "drawn11": {
+      "start": {
+        "budget": 1024,
+        "total": 303,
+        "by_pool": {
+          "env": 12.625
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 268,
+        "by_pool": {
+          "env": 11.166666666666666
+        }
+      },
+      "gain": -35
+    },
+    "drawn13": {
+      "start": {
+        "budget": 1024,
+        "total": 214,
+        "by_pool": {
+          "env": 8.916666666666666
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 228,
+        "by_pool": {
+          "env": 9.5
+        }
+      },
+      "gain": 14
+    },
+    "metric555001": {
+      "start": {
+        "budget": 1024,
+        "total": 322,
+        "by_pool": {
+          "seen_centre": 11.333333333333334,
+          "unfamiliar_centre": 2.0833333333333335
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 364,
+        "by_pool": {
+          "seen_centre": 10.291666666666666,
+          "unfamiliar_centre": 4.875
+        }
+      },
+      "gain": 42
+    },
+    "str7": {
+      "start": {
+        "budget": 1024,
+        "total": 4569,
+        "by_pool": {
+          "trained": 72.16666666666667,
+          "unfamiliar": 56.875,
+          "untrained": 61.333333333333336
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 4569,
+        "by_pool": {
+          "trained": 72.16666666666667,
+          "unfamiliar": 56.875,
+          "untrained": 61.333333333333336
+        }
+      },
+      "gain": 0
+    }
+  },
+  "lives": {
+    "mech": 6,
+    "drawn7": 3,
+    "metric777001": 3,
+    "drawn11": 2,
+    "drawn13": 2,
+    "metric555001": 2,
+    "str7": 3
+  },
+  "resource": {
+    "live_scans": 206438400,
+    "proof_scans": 159744000,
+    "invention_tests": 1797089
+  },
+  "kept_changes": [
+    {
+      "life": 0,
+      "area": "metric777001",
+      "change": "language +29",
+      "gain": 249,
+      "version": 1
+    }
+  ],
+  "invented": {
+    "kept": 29,
+    "by_true_family": {
+      "xormod": 15,
+      "popcount": 3,
+      "novel": 11
+    }
+  }
+}

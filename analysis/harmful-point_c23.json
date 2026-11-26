@@ -1,0 +1,168 @@
+{
+  "name": "point_c23",
+  "per_pool": 12,
+  "kept": 20,
+  "harmful": 5,
+  "rows": [
+    {
+      "version": 1,
+      "area": "mech",
+      "change": "language +40 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 687,
+      "after": 924,
+      "harmful": false
+    },
+    {
+      "version": 2,
+      "area": "mech",
+      "change": "model g=7 pw=3 from 192 worlds + prior",
+      "before": 910,
+      "after": 913,
+      "harmful": false
+    },
+    {
+      "version": 3,
+      "area": "mech",
+      "change": "language +40 + prune -32 + model g=6 pw=3 from 288 worlds + prior",
+      "before": 948,
+      "after": 1113,
+      "harmful": false
+    },
+    {
+      "version": 4,
+      "area": "drawn7",
+      "change": "language +40 + prune -17 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 121,
+      "after": 188,
+      "harmful": false
+    },
+    {
+      "version": 5,
+      "area": "drawn7",
+      "change": "language +40 + prune -8 + model g=7 pw=4 from 192 worlds + prior",
+      "before": 205,
+      "after": 185,
+      "harmful": true
+    },
+    {
+      "version": 6,
+      "area": "drawn7",
+      "change": "model g=6 pw=4 from 288 worlds + prior",
+      "before": 201,
+      "after": 201,
+      "harmful": false
+    },
+    {
+      "version": 7,
+      "area": "drawn7",
+      "change": "prune -29",
+      "before": 201,
+      "after": 182,
+      "harmful": true
+    },
+    {
+      "version": 8,
+      "area": "drawn7",
+      "change": "language +40",
+      "before": 182,
+      "after": 177,
+      "harmful": true
+    },
+    {
+      "version": 9,
+      "area": "metric777001",
+      "change": "language +33 + prune -41 + model g=7 pw=2 from 96 worlds + prior",
+      "before": 234,
+      "after": 682,
+      "harmful": false
+    },
+    {
+      "version": 10,
+      "area": "metric777001",
+      "change": "language +40 + prune -25 + model g=8 pw=3 from 192 worlds + prior",
+      "before": 773,
+      "after": 814,
+      "harmful": false
+    },
+    {
+      "version": 11,
+      "area": "metric777001",
+      "change": "model g=8 pw=2 from 288 worlds + prior",
+      "before": 875,
+      "after": 879,
+      "harmful": false
+    },
+    {
+      "version": 12,
+      "area": "drawn11",
+      "change": "language +40 + prune -63 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 82,
+      "after": 152,
+      "harmful": false
+    },
+    {
+      "version": 13,
+      "area": "drawn11",
+      "change": "language +40 + prune -9 + model g=7 pw=4 from 192 worlds + prior",
+      "before": 166,
+      "after": 156,
+      "harmful": true
+    },
+    {
+      "version": 14,
+      "area": "drawn13",
+      "change": "language +40 + prune -34 + model g=8 pw=4 from 96 worlds + prior",
+      "before": 93,
+      "after": 172,
+      "harmful": false
+    },
+    {
+      "version": 15,
+      "area": "drawn13",
+      "change": "language +40 + prune -28 + model g=7 pw=4 from 192 worlds + prior",
+      "before": 153,
+      "after": 209,
+      "harmful": false
+    },
+    {
+      "version": 16,
+      "area": "metric555001",
+      "change": "language +39 + prune -40 + model g=7 pw=3 from 96 worlds + prior",
+      "before": 206,
+      "after": 807,
+      "harmful": false
+    },
+    {
+      "version": 17,
+      "area": "metric555001",
+      "change": "language +40 + prune -27 + model g=8 pw=2 from 192 worlds + prior",
+      "before": 905,
+      "after": 1059,
+      "harmful": false
+    },
+    {
+      "version": 18,
+      "area": "str7",
+      "change": "language +16 + prune -46 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 2292,
+      "after": 2840,
+      "harmful": false
+    },
+    {
+      "version": 19,
+      "area": "mech",
+      "change": "language +40 + prune -43 + model g=7 pw=3 from 480 worlds + prior",
+      "before": 1031,
+      "after": 1038,
+      "harmful": false
+    },
+    {
+      "version": 20,
+      "area": "mech",
+      "change": "prune -7",
+      "before": 1056,
+      "after": 1051,
+      "harmful": true
+    }
+  ]
+}

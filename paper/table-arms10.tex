@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{The review-002 arms on all ten seeds of the final protocol, meta-level off. G as in Table~\ref{tab:arms}, mean over the ten seeds; differences from full are means over seeds with paired 95\% bootstrap intervals, on the seven seeds no arm had run on and on all ten. The verdict reads the preregistered set (the seven new seeds; all ten for time-matched, which had run on none): ahead or behind when the interval excludes zero, else tie. Ahead counts the seeds of that set on which the arm beat full. Brier score of the nine committed forecasts 0.105.}
+\label{tab:arms10}
+\small
+\begin{tabular}{lrllrll}
+\toprule
+Arm & G & $-$ full, seven new seeds & $-$ full, all ten & Ahead & Harmful & Verdict \\
+\midrule
+full & 0.721 & -- & -- & -- & 10 of 117 & -- \\
+accept-all & 0.737 & $+0.025$ [$-0.042$, $+0.097$] & $+0.017$ [$-0.031$, $+0.071$] & 3 of 7 & 58 of 210 & tie \\
+point & 0.768 & $+0.063$ [$-0.005$, $+0.145$] & $+0.047$ [$-0.004$, $+0.111$] & 5 of 7 & 42 of 194 & tie \\
+matched & 0.827 & $+0.111$ [$+0.042$, $+0.190$] & $+0.107$ [$+0.056$, $+0.162$] & 7 of 7 & -- & ahead \\
+no-guidance & 0.016 & $-0.728$ [$-0.837$, $-0.596$] & $-0.704$ [$-0.789$, $-0.613$] & 0 of 7 & -- & behind \\
+frequency & 0.533 & $-0.190$ [$-0.254$, $-0.123$] & $-0.188$ [$-0.236$, $-0.140$] & 0 of 7 & -- & behind \\
+no-invention & 0.459 & $-0.269$ [$-0.390$, $-0.149$] & $-0.262$ [$-0.351$, $-0.175$] & 1 of 7 & -- & behind \\
+time-matched & 0.793 & $+0.099$ [$+0.040$, $+0.162$] & $+0.072$ [$+0.019$, $+0.129$] & 8 of 10 & -- & ahead \\
+\bottomrule
+\end{tabular}
+\end{table}

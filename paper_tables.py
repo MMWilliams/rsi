@@ -80,6 +80,24 @@ def arms():
           'tab:arms', 'lrlrlll', 'Arm & G & G $-$ full, per seed & Scans & Kept & Harmful & Outcome', rows)
 
 
+def arms10():
+    data = load('review002-arms10.json')
+    full = data['full']
+    rows = [['full', f'{full["mean_G"]:.3f}', '--', '--', '--', f'{full["harm"]["harmful"]} of {full["harm"]["kept"]}', '--']]
+    def diff(d):
+        return f'${d["mean"]:+.3f}$ [${d["interval"][0]:+.3f}$, ${d["interval"][1]:+.3f}$]'
+    for arm, a in data['arms'].items():
+        primary = a['all' if arm == 'time-matched' else 'new']
+        harm = f'{a["harm"]["harmful"]} of {a["harm"]["kept"]}' if 'harm' in a else '--'
+        rows.append([arm, f'{a["mean_G"]:.3f}', diff(a['new']), diff(a['all']), f'{primary["ahead_on"]} of {len(primary["per_seed"])}', harm, primary['verdict']])
+    write('table-arms10.tex',
+          'The review-002 arms on all ten seeds of the final protocol, meta-level off. G as in Table~\\ref{tab:arms}, mean over the ten seeds; '
+          'differences from full are means over seeds with paired 95\\% bootstrap intervals, on the seven seeds no arm had run on and on all ten. '
+          'The verdict reads the preregistered set (the seven new seeds; all ten for time-matched, which had run on none): ahead or behind when the interval excludes zero, else tie. '
+          f'Ahead counts the seeds of that set on which the arm beat full. Brier score of the nine committed forecasts {data["brier"]:.3f}.',
+          'tab:arms10', 'lrllrll', 'Arm & G & $-$ full, seven new seeds & $-$ full, all ten & Ahead & Harmful & Verdict', rows)
+
+
 def second_draw():
     data = load('review002-second-draw.json')
     first = load('review002-arms.json')['arms']
@@ -119,4 +137,5 @@ if __name__ == '__main__':
     rejudged()
     truth()
     arms()
+    arms10()
     second_draw()

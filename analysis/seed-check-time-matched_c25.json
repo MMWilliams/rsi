@@ -1,0 +1,325 @@
+{
+  "name": "time-matched_c25",
+  "version": 23,
+  "budget": 1024,
+  "areas": {
+    "mech": {
+      "start": {
+        "budget": 1024,
+        "total": 1124,
+        "by_pool": {
+          "trained": 19.5,
+          "unfamiliar": 5.0,
+          "untrained": 22.333333333333332
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 1973,
+        "by_pool": {
+          "trained": 32.166666666666664,
+          "unfamiliar": 22.791666666666668,
+          "untrained": 27.25
+        }
+      },
+      "gain": 849
+    },
+    "drawn7": {
+      "start": {
+        "budget": 1024,
+        "total": 276,
+        "by_pool": {
+          "env": 11.5
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 399,
+        "by_pool": {
+          "env": 16.625
+        }
+      },
+      "gain": 123
+    },
+    "metric777001": {
+      "start": {
+        "budget": 1024,
+        "total": 348,
+        "by_pool": {
+          "seen_centre": 10.166666666666666,
+          "unfamiliar_centre": 4.333333333333333
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 1443,
+        "by_pool": {
+          "seen_centre": 31.291666666666668,
+          "unfamiliar_centre": 28.833333333333332
+        }
+      },
+      "gain": 1095
+    },
+    "drawn11": {
+      "start": {
+        "budget": 1024,
+        "total": 275,
+        "by_pool": {
+          "env": 11.458333333333334
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 408,
+        "by_pool": {
+          "env": 17.0
+        }
+      },
+      "gain": 133
+    },
+    "drawn13": {
+      "start": {
+        "budget": 1024,
+        "total": 296,
+        "by_pool": {
+          "env": 12.333333333333334
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 328,
+        "by_pool": {
+          "env": 13.666666666666666
+        }
+      },
+      "gain": 32
+    },
+    "metric555001": {
+      "start": {
+        "budget": 1024,
+        "total": 317,
+        "by_pool": {
+          "seen_centre": 10.916666666666666,
+          "unfamiliar_centre": 2.2916666666666665
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 1786,
+        "by_pool": {
+          "seen_centre": 50.0,
+          "unfamiliar_centre": 24.416666666666668
+        }
+      },
+      "gain": 1469
+    },
+    "str7": {
+      "start": {
+        "budget": 1024,
+        "total": 4584,
+        "by_pool": {
+          "trained": 71.04166666666667,
+          "unfamiliar": 51.5,
+          "untrained": 68.45833333333333
+        }
+      },
+      "carried": {
+        "budget": 1024,
+        "total": 5789,
+        "by_pool": {
+          "trained": 86.45833333333333,
+          "unfamiliar": 77.5,
+          "untrained": 77.25
+        }
+      },
+      "gain": 1205
+    }
+  },
+  "lives": {
+    "mech": 8,
+    "drawn7": 4,
+    "metric777001": 1,
+    "drawn11": 2,
+    "drawn13": 3,
+    "metric555001": 4,
+    "str7": 1
+  },
+  "resource": {
+    "live_scans": 226099200,
+    "proof_scans": 0,
+    "invention_tests": 2075281
+  },
+  "kept_changes": [
+    {
+      "life": 0,
+      "area": "mech",
+      "change": "language +40 + model g=7 pw=4 from 96 worlds + prior",
+      "gain": 0,
+      "version": 1
+    },
+    {
+      "life": 1,
+      "area": "mech",
+      "change": "language +40 + model g=7 pw=2 from 192 worlds + prior",
+      "gain": 0,
+      "version": 2
+    },
+    {
+      "life": 2,
+      "area": "mech",
+      "change": "language +40 + prune -28 + model g=8 pw=3 from 288 worlds + prior",
+      "gain": 0,
+      "version": 3
+    },
+    {
+      "life": 3,
+      "area": "mech",
+      "change": "language +40 + prune -38 + model g=6 pw=3 from 384 worlds + prior",
+      "gain": 0,
+      "version": 4
+    },
+    {
+      "life": 4,
+      "area": "mech",
+      "change": "language +40 + prune -46 + model g=6 pw=2 from 480 worlds + prior",
+      "gain": 0,
+      "version": 5
+    },
+    {
+      "life": 5,
+      "area": "mech",
+      "change": "language +40 + prune -43 + model g=7 pw=3 from 576 worlds + prior",
+      "gain": 0,
+      "version": 6
+    },
+    {
+      "life": 6,
+      "area": "mech",
+      "change": "language +40 + prune -41 + model g=8 pw=4 from 672 worlds + prior",
+      "gain": 0,
+      "version": 7
+    },
+    {
+      "life": 0,
+      "area": "drawn7",
+      "change": "language +40 + prune -35 + model g=7 pw=4 from 96 worlds + prior",
+      "gain": 0,
+      "version": 8
+    },
+    {
+      "life": 1,
+      "area": "drawn7",
+      "change": "language +40 + prune -23 + model g=7 pw=4 from 192 worlds + prior",
+      "gain": 0,
+      "version": 9
+    },
+    {
+      "life": 2,
+      "area": "drawn7",
+      "change": "language +40 + prune -37 + model g=7 pw=4 from 288 worlds + prior",
+      "gain": 0,
+      "version": 10
+    },
+    {
+      "life": 3,
+      "area": "drawn7",
+      "change": "language +40 + prune -43 + model g=6 pw=4 from 384 worlds + prior",
+      "gain": 0,
+      "version": 11
+    },
+    {
+      "life": 0,
+      "area": "metric777001",
+      "change": "language +40 + prune -39 + model g=8 pw=2 from 96 worlds + prior",
+      "gain": 0,
+      "version": 12
+    },
+    {
+      "life": 0,
+      "area": "drawn11",
+      "change": "language +40 + prune -10 + model g=7 pw=4 from 96 worlds + prior",
+      "gain": 0,
+      "version": 13
+    },
+    {
+      "life": 1,
+      "area": "drawn11",
+      "change": "language +40 + prune -35 + model g=6 pw=4 from 192 worlds + prior",
+      "gain": 0,
+      "version": 14
+    },
+    {
+      "life": 0,
+      "area": "drawn13",
+      "change": "language +40 + prune -41 + model g=6 pw=4 from 96 worlds + prior",
+      "gain": 0,
+      "version": 15
+    },
+    {
+      "life": 1,
+      "area": "drawn13",
+      "change": "language +40 + prune -29 + model g=6 pw=3 from 192 worlds + prior",
+      "gain": 0,
+      "version": 16
+    },
+    {
+      "life": 2,
+      "area": "drawn13",
+      "change": "language +40 + prune -37 + model g=6 pw=4 from 288 worlds + prior",
+      "gain": 0,
+      "version": 17
+    },
+    {
+      "life": 0,
+      "area": "metric555001",
+      "change": "language +40 + prune -45 + model g=7 pw=2 from 96 worlds + prior",
+      "gain": 0,
+      "version": 18
+    },
+    {
+      "life": 1,
+      "area": "metric555001",
+      "change": "language +40 + prune -27 + model g=8 pw=2 from 192 worlds + prior",
+      "gain": 0,
+      "version": 19
+    },
+    {
+      "life": 2,
+      "area": "metric555001",
+      "change": "language +40 + prune -47 + model g=8 pw=2 from 288 worlds + prior",
+      "gain": 0,
+      "version": 20
+    },
+    {
+      "life": 3,
+      "area": "metric555001",
+      "change": "language +40 + prune -38 + model g=8 pw=2 from 384 worlds + prior",
+      "gain": 0,
+      "version": 21
+    },
+    {
+      "life": 0,
+      "area": "str7",
+      "change": "language +17 + prune -42 + model g=6 pw=3 from 96 worlds + prior",
+      "gain": 0,
+      "version": 22
+    },
+    {
+      "life": 7,
+      "area": "mech",
+      "change": "language +40 + prune -25 + model g=6 pw=3 from 768 worlds + prior",
+      "gain": 0,
+      "version": 23
+    }
+  ],
+  "invented": {
+    "kept": 148,
+    "by_true_family": {
+      "xormod": 24,
+      "popcount": 25,
+      "novel": 82,
+      "str:generator": 11,
+      "str:novel": 6
+    }
+  }
+}

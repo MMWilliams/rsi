@@ -1,0 +1,184 @@
+{
+  "name": "point_c27",
+  "per_pool": 12,
+  "kept": 22,
+  "harmful": 5,
+  "rows": [
+    {
+      "version": 1,
+      "area": "mech",
+      "change": "language +40 + model g=6 pw=3 from 96 worlds + prior",
+      "before": 599,
+      "after": 725,
+      "harmful": false
+    },
+    {
+      "version": 2,
+      "area": "mech",
+      "change": "language +40 + model g=6 pw=3 from 192 worlds + prior",
+      "before": 748,
+      "after": 785,
+      "harmful": false
+    },
+    {
+      "version": 3,
+      "area": "mech",
+      "change": "language +40 + prune -27 + model g=8 pw=3 from 288 worlds + prior",
+      "before": 811,
+      "after": 836,
+      "harmful": false
+    },
+    {
+      "version": 4,
+      "area": "mech",
+      "change": "prune -45",
+      "before": 844,
+      "after": 875,
+      "harmful": false
+    },
+    {
+      "version": 5,
+      "area": "mech",
+      "change": "language +40",
+      "before": 875,
+      "after": 858,
+      "harmful": true
+    },
+    {
+      "version": 6,
+      "area": "drawn7",
+      "change": "language +40 + prune -14 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 144,
+      "after": 180,
+      "harmful": false
+    },
+    {
+      "version": 7,
+      "area": "drawn7",
+      "change": "prune -29",
+      "before": 191,
+      "after": 224,
+      "harmful": false
+    },
+    {
+      "version": 8,
+      "area": "drawn7",
+      "change": "language +40",
+      "before": 224,
+      "after": 210,
+      "harmful": true
+    },
+    {
+      "version": 9,
+      "area": "drawn7",
+      "change": "model g=7 pw=4 from 288 worlds + prior",
+      "before": 205,
+      "after": 197,
+      "harmful": true
+    },
+    {
+      "version": 10,
+      "area": "drawn7",
+      "change": "prune -19",
+      "before": 197,
+      "after": 195,
+      "harmful": true
+    },
+    {
+      "version": 11,
+      "area": "metric777001",
+      "change": "language +40 + prune -70 + model g=8 pw=3 from 96 worlds + prior",
+      "before": 217,
+      "after": 640,
+      "harmful": false
+    },
+    {
+      "version": 12,
+      "area": "metric777001",
+      "change": "language +40 + prune -2 + model g=8 pw=2 from 192 worlds + prior",
+      "before": 699,
+      "after": 727,
+      "harmful": false
+    },
+    {
+      "version": 13,
+      "area": "metric777001",
+      "change": "model g=8 pw=2 from 288 worlds + prior",
+      "before": 821,
+      "after": 853,
+      "harmful": false
+    },
+    {
+      "version": 14,
+      "area": "metric777001",
+      "change": "prune -38",
+      "before": 853,
+      "after": 991,
+      "harmful": false
+    },
+    {
+      "version": 15,
+      "area": "drawn11",
+      "change": "language +40 + prune -22 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 180,
+      "after": 210,
+      "harmful": false
+    },
+    {
+      "version": 16,
+      "area": "drawn11",
+      "change": "language +40 + prune -6 + model g=8 pw=4 from 192 worlds + prior",
+      "before": 188,
+      "after": 209,
+      "harmful": false
+    },
+    {
+      "version": 17,
+      "area": "drawn13",
+      "change": "language +40 + prune -33 + model g=6 pw=3 from 96 worlds + prior",
+      "before": 96,
+      "after": 166,
+      "harmful": false
+    },
+    {
+      "version": 18,
+      "area": "drawn13",
+      "change": "language +40 + prune -33 + model g=6 pw=4 from 192 worlds + prior",
+      "before": 171,
+      "after": 178,
+      "harmful": false
+    },
+    {
+      "version": 19,
+      "area": "metric555001",
+      "change": "language +32 + prune -40 + model g=8 pw=2 from 96 worlds + prior",
+      "before": 214,
+      "after": 844,
+      "harmful": false
+    },
+    {
+      "version": 20,
+      "area": "metric555001",
+      "change": "language +40 + prune -29 + model g=7 pw=2 from 192 worlds + prior",
+      "before": 844,
+      "after": 941,
+      "harmful": false
+    },
+    {
+      "version": 21,
+      "area": "str7",
+      "change": "language +17 + prune -41 + model g=6 pw=3 from 96 worlds + prior",
+      "before": 2314,
+      "after": 3008,
+      "harmful": false
+    },
+    {
+      "version": 22,
+      "area": "str7",
+      "change": "prune -50 + model g=8 pw=4 from 288 worlds + prior",
+      "before": 3038,
+      "after": 3027,
+      "harmful": true
+    }
+  ]
+}

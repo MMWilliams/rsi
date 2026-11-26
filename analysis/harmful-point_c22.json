@@ -1,0 +1,168 @@
+{
+  "name": "point_c22",
+  "per_pool": 12,
+  "kept": 20,
+  "harmful": 6,
+  "rows": [
+    {
+      "version": 1,
+      "area": "mech",
+      "change": "language +40 + model g=7 pw=4 from 96 worlds + prior",
+      "before": 681,
+      "after": 781,
+      "harmful": false
+    },
+    {
+      "version": 2,
+      "area": "mech",
+      "change": "language +40 + model g=6 pw=4 from 192 worlds + prior",
+      "before": 853,
+      "after": 838,
+      "harmful": true
+    },
+    {
+      "version": 3,
+      "area": "mech",
+      "change": "language +40 + prune -26 + model g=6 pw=3 from 288 worlds + prior",
+      "before": 852,
+      "after": 851,
+      "harmful": true
+    },
+    {
+      "version": 4,
+      "area": "mech",
+      "change": "language +40 + prune -44 + model g=7 pw=3 from 384 worlds + prior",
+      "before": 845,
+      "after": 942,
+      "harmful": false
+    },
+    {
+      "version": 5,
+      "area": "drawn7",
+      "change": "language +40 + prune -37 + model g=8 pw=4 from 96 worlds + prior",
+      "before": 80,
+      "after": 138,
+      "harmful": false
+    },
+    {
+      "version": 6,
+      "area": "drawn7",
+      "change": "language +40 + prune -27 + model g=8 pw=4 from 192 worlds + prior",
+      "before": 168,
+      "after": 153,
+      "harmful": true
+    },
+    {
+      "version": 7,
+      "area": "drawn7",
+      "change": "language +40 + prune -40 + model g=6 pw=4 from 288 worlds + prior",
+      "before": 153,
+      "after": 160,
+      "harmful": false
+    },
+    {
+      "version": 8,
+      "area": "metric777001",
+      "change": "language +40 + prune -43 + model g=8 pw=2 from 96 worlds + prior",
+      "before": 278,
+      "after": 726,
+      "harmful": false
+    },
+    {
+      "version": 9,
+      "area": "metric777001",
+      "change": "language +40 + prune -16 + model g=8 pw=2 from 192 worlds + prior",
+      "before": 730,
+      "after": 779,
+      "harmful": false
+    },
+    {
+      "version": 10,
+      "area": "metric777001",
+      "change": "language +40 + prune -41 + model g=8 pw=2 from 288 worlds + prior",
+      "before": 830,
+      "after": 809,
+      "harmful": true
+    },
+    {
+      "version": 11,
+      "area": "drawn11",
+      "change": "language +40 + prune -39 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 65,
+      "after": 185,
+      "harmful": false
+    },
+    {
+      "version": 12,
+      "area": "drawn11",
+      "change": "prune -38",
+      "before": 189,
+      "after": 207,
+      "harmful": false
+    },
+    {
+      "version": 13,
+      "area": "drawn11",
+      "change": "language +40",
+      "before": 207,
+      "after": 196,
+      "harmful": true
+    },
+    {
+      "version": 14,
+      "area": "drawn13",
+      "change": "language +40 + prune -23 + model g=6 pw=4 from 96 worlds + prior",
+      "before": 135,
+      "after": 153,
+      "harmful": false
+    },
+    {
+      "version": 15,
+      "area": "metric555001",
+      "change": "language +40 + prune -61 + model g=8 pw=4 from 96 worlds + prior",
+      "before": 144,
+      "after": 571,
+      "harmful": false
+    },
+    {
+      "version": 16,
+      "area": "metric555001",
+      "change": "language +40 + prune -3 + model g=7 pw=2 from 192 worlds + prior",
+      "before": 651,
+      "after": 743,
+      "harmful": false
+    },
+    {
+      "version": 17,
+      "area": "str7",
+      "change": "language +17 + prune -34 + model g=6 pw=3 from 96 worlds + prior",
+      "before": 2402,
+      "after": 2931,
+      "harmful": false
+    },
+    {
+      "version": 18,
+      "area": "str7",
+      "change": "prune -32 + model g=7 pw=3 from 192 worlds + prior",
+      "before": 2997,
+      "after": 2878,
+      "harmful": true
+    },
+    {
+      "version": 19,
+      "area": "str7",
+      "change": "prune -12 + model g=7 pw=3 from 288 worlds + prior",
+      "before": 2885,
+      "after": 3004,
+      "harmful": false
+    },
+    {
+      "version": 20,
+      "area": "mech",
+      "change": "language +40 + model g=6 pw=3 from 576 worlds + prior",
+      "before": 966,
+      "after": 1047,
+      "harmful": false
+    }
+  ]
+}

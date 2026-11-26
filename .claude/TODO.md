@@ -43,6 +43,12 @@ are for replication only. Nothing proven is reset between generations.
       check at 2% passed 2 of 7 that truly lowered an area, refused 6 of 15
       that did not; 3 of 4 forecasts, Brier 0.156. A and B still running.
       New backlog from C: larger cross-area set; truth labels on all ten seeds.
+      11-12 d557c06: papers name tag seed-growth-arxiv-v2 and say A and B
+      are still running; bundle rebuilt. Tag v2 NOT created, waits on reese.
+      11-26 FINAL: A and B in both papers (table-arms10), tag
+      seed-growth-arxiv-v2 pushed; reese pivots off RSI after this. Dymitr v2
+      review items left as Next: unseen metric centres + weighting,
+      unhandicapped start on ten seeds, maze (mouse/cheese/cat) task.
       Paper text already in: the 9% untrained drop is the dev agent's
       (Section 6), body chronology cut to a pointer, appendix in paragraphs.
       Open with reese: LLM-agent experiment (review item 4), still declined
